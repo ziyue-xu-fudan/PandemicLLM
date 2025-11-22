@@ -47,6 +47,9 @@ env:
 ## Supervised  Fine-tuning (SFT)
 PandemicLLM supports instruction fine-tuning a LLM on graph. An RNN is used to map the continuous sequence to text space (as tokens). We recommend to use BF16 for stable training. To reproduce our results, you should run the following scripts under the same environment we listed above:
 
+## 中文训练流程说明下载
+如果需要中文版的 SFT 代码讲解与训练循环逐行说明，请查阅 `docs/sft_code_walkthrough_cn.md`。该文件已包含 DataLoader 构建、训练/评估/保存逻辑的详细解读，可直接下载查看。
+
 ### PandemicLLM-1 1-week
 ```shell
 cd src/scripts
